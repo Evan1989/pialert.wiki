@@ -51,7 +51,7 @@ _Рассматривается альтернативный вариант по
 
 ![Статистика по ошибке](https://downloader.disk.yandex.ru/preview/97f8bbfd33de5560b334592fde380a6f287946e967b9743b880162084ad24419/62717198/K97od6HXpgIUsfhEOysKCaw-EWi4BSw0_axNVBG-c4uDnpS_QrzdfFBDpdqwMNjzRbNp_tD5mEW-2asIOTH1vA%3D%3D?uid=0&filename=Statistic1.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&owner_uid=0&tknv=v2&size=1820x992)
 
-![Статистика по системе](https://2.downloader.disk.yandex.ru/preview/25d4008091005e4c89a20143e42e975ffa987ee974c7d115ce9e7cf86600387d/inf/2BDJDoM4mPcI_ddyqk5i8GWsiPwr8CR2BvOZW4qRM-h_y4QlFA1cPy9nCAOIR3zCGMwRlrY_koV6eGqEdSO_rQ%3D%3D?uid=8967546&filename=statistic2.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&owner_uid=8967546&tknv=v2&size=1820x992)
+![Статистика по системе](https://downloader.disk.yandex.ru/preview/4def31589414f204e0d5b0b4b80aede0d61d1833201251d8483197b62602bf03/627173b7/2BDJDoM4mPcI_ddyqk5i8GWsiPwr8CR2BvOZW4qRM-h_y4QlFA1cPy9nCAOIR3zCGMwRlrY_koV6eGqEdSO_rQ%3D%3D?uid=0&filename=statistic2.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&owner_uid=0&tknv=v2&size=1820x992)
 
 # Статистика о пользе PiAlert
 
