@@ -11,7 +11,7 @@
 - Сегодняшний дежурный не видит, чем закончился анализ алерта вчера.
 
 Для решения этих проблем предлагается можно использовать систему PiAlert:
-![Purpose of the system](https://raw.githubusercontent.com/Evan1989/pialert/main/img/goal.jpg)
+![Цель системы](https://downloader.disk.yandex.ru/preview/8736428a5a9af10e06729aeb6fcda37039fae1e79e52d2213f96c7b0aea9e009/627167c1/UXFFSVBw4VMiu8kBOlIvjeZE_njEZqHci4bQ0ADn5X5JXHP1tbIR_ryHjjhDuKc9CYCeI9sKx0foA2VrP6gp3w%3D%3D?uid=0&filename=Goal.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&owner_uid=0&tknv=v2&size=1820x992)
 
 Альтернатива от вендора - использовать функциональность SAP Solution Manager. Но стандартная реализация агрегации алертов SAP PI неудобна, она стирает большую часть важной для службы поддержки информации (например message id). Наш опыт показал, что использование стандарта SolMan возможно только после серьезной разработки ABAP (Fiori).
 
@@ -34,11 +34,11 @@ _Рассматривается альтернативный вариант по
 - Если текст похож на 50% - 95% процентов, то алерт попадает в новую группу, но ему ставится отметка "на ручной анализ".
 - Если текст иной, то заводится новая группа.
 
-_TODO скрин Рабочего стола_
+![Рабочий стол](https://downloader.disk.yandex.ru/preview/f373092b7064f0491e58215de4f2be9f8ec0f93de0ede1ff997beec5c1401090/62717090/eGK3_fzMIpziyJm2JC59UVFpB4JEhXRhXs6QGI_Qyr2sp7PUBrGoXMth8hNwTYyhtlfuN8YWJNLaf69tWeUnWQ%3D%3D?uid=0&filename=Dashboard.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&owner_uid=0&tknv=v2&size=2048x2048)
 
 Таким образом, все алерты группируются по типу ошибок. В большинстве случаев это происходит автоматически, в остальных случаях, сотрудник поддержки принимает решение, объединить ли две группы или оставить разными (ручная агрегация).
 
-_TODO скрин ручной агрегации_
+![Ручная агрегация](https://downloader.disk.yandex.ru/preview/87f1deebf7bf4392c223e9083df659a422451b866612f8ae5dfa5f3ba86c1955/627170bc/6GZebgpyViJSas_u7vxtDpfWy2O39jMuoL00rGxeMoSYfPwxdd45aa4x2yM3Dd_UxIQ_CY3polv9cMLuDXfxaQ%3D%3D?uid=0&filename=union.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&owner_uid=0&tknv=v2&size=2048x2048)
 
 # Прочий функционал системы
 
@@ -49,9 +49,9 @@ _TODO скрин ручной агрегации_
 5. Система блокировок в web интерфейсе (на уровне полей ввода) для одновременной работы нескольких человек.
 6. Экспорт собранной базы знаний в Excel.
 
-_TODO Скрин статистики 1_
+![Статистика по ошибке](https://downloader.disk.yandex.ru/preview/97f8bbfd33de5560b334592fde380a6f287946e967b9743b880162084ad24419/62717198/K97od6HXpgIUsfhEOysKCaw-EWi4BSw0_axNVBG-c4uDnpS_QrzdfFBDpdqwMNjzRbNp_tD5mEW-2asIOTH1vA%3D%3D?uid=0&filename=Statistic1.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&owner_uid=0&tknv=v2&size=1820x992)
 
-_TODO Скрин статистики 2_
+![Статистика по системе](https://downloader.disk.yandex.ru/preview/af3e13d0d81037e7316d672c33fdec14152491211b778aec5c2d8406165182e3/627171b8/F-n1xxrsNOYS_UfqbJHVE_Yz2k3H5o7ZstwZ_LMQTKSfFJ_nyu1CzkHzJFpXaXlbc3ckwY29VV3ngw3fIygGCw%3D%3D?uid=0&filename=statistic2.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&owner_uid=0&tknv=v2&size=1820x992)
 
 # Статистика о пользе PiAlert
 
