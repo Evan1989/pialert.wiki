@@ -11,7 +11,7 @@
 - Сегодняшний дежурный не видит, чем закончился анализ алерта вчера.
 
 Для решения этих проблем предлагается можно использовать систему PiAlert:
-![Цель системы](https://downloader.disk.yandex.ru/preview/8736428a5a9af10e06729aeb6fcda37039fae1e79e52d2213f96c7b0aea9e009/627167c1/UXFFSVBw4VMiu8kBOlIvjeZE_njEZqHci4bQ0ADn5X5JXHP1tbIR_ryHjjhDuKc9CYCeI9sKx0foA2VrP6gp3w%3D%3D?uid=0&filename=Goal.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&owner_uid=0&tknv=v2&size=1820x992)
+![Цель системы](https://github.com/Evan1989/pialert/wiki/RU_Goal.png)
 
 Альтернатива от вендора - использовать функциональность SAP Solution Manager. Но стандартная реализация агрегации алертов SAP PI неудобна, она стирает большую часть важной для службы поддержки информации (например message id). Наш опыт показал, что использование стандарта SolMan возможно только после серьезной разработки ABAP (Fiori).
 
@@ -34,11 +34,11 @@ _Рассматривается альтернативный вариант по
 - Если текст похож на 50% - 95% процентов, то алерт попадает в новую группу, но ему ставится отметка "на ручной анализ".
 - Если текст иной, то заводится новая группа.
 
-![Рабочий стол](https://downloader.disk.yandex.ru/preview/f373092b7064f0491e58215de4f2be9f8ec0f93de0ede1ff997beec5c1401090/62717090/eGK3_fzMIpziyJm2JC59UVFpB4JEhXRhXs6QGI_Qyr2sp7PUBrGoXMth8hNwTYyhtlfuN8YWJNLaf69tWeUnWQ%3D%3D?uid=0&filename=Dashboard.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&owner_uid=0&tknv=v2&size=2048x2048)
+![Рабочий стол](https://github.com/Evan1989/pialert/wiki/RU_Dashboard.png)
 
 Таким образом, все алерты группируются по типу ошибок. В большинстве случаев это происходит автоматически, в остальных случаях, сотрудник поддержки принимает решение, объединить ли две группы или оставить разными (ручная агрегация).
 
-![Ручная агрегация](https://downloader.disk.yandex.ru/preview/87f1deebf7bf4392c223e9083df659a422451b866612f8ae5dfa5f3ba86c1955/627170bc/6GZebgpyViJSas_u7vxtDpfWy2O39jMuoL00rGxeMoSYfPwxdd45aa4x2yM3Dd_UxIQ_CY3polv9cMLuDXfxaQ%3D%3D?uid=0&filename=union.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&owner_uid=0&tknv=v2&size=2048x2048)
+![Ручная агрегация](https://github.com/Evan1989/pialert/wiki/RU_Union.png)
 
 # Прочий функционал системы
 
@@ -49,9 +49,9 @@ _Рассматривается альтернативный вариант по
 5. Экспорт собранной базы знаний в Excel.
 6. Расчет статистики в разрезе типов ошибок или систем.
 
-![Статистика по ошибке](https://downloader.disk.yandex.ru/preview/97f8bbfd33de5560b334592fde380a6f287946e967b9743b880162084ad24419/62717198/K97od6HXpgIUsfhEOysKCaw-EWi4BSw0_axNVBG-c4uDnpS_QrzdfFBDpdqwMNjzRbNp_tD5mEW-2asIOTH1vA%3D%3D?uid=0&filename=Statistic1.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&owner_uid=0&tknv=v2&size=1820x992)
+![Статистика по ошибке](https://github.com/Evan1989/pialert/wiki/RU_Statistic1.png)
 
-![Статистика по системе](https://downloader.disk.yandex.ru/preview/4def31589414f204e0d5b0b4b80aede0d61d1833201251d8483197b62602bf03/627173b7/2BDJDoM4mPcI_ddyqk5i8GWsiPwr8CR2BvOZW4qRM-h_y4QlFA1cPy9nCAOIR3zCGMwRlrY_koV6eGqEdSO_rQ%3D%3D?uid=0&filename=statistic2.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&owner_uid=0&tknv=v2&size=1820x992)
+![Статистика по системе](https://github.com/Evan1989/pialert/wiki/RU_Statistic2.png)
 
 # Статистика о пользе PiAlert
 
